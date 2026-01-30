@@ -46,8 +46,8 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install --break-system-packages langchain langchain-openai fastapi uvicorn python-dotenv sse-starlette
 
 # Set your OpenAI API key
-export OPENAI_API_KEY="your-api-key-here"
-# Or create a .env file with: OPENAI_API_KEY=your-api-key-here
+export Groq_API_KEY="your-api-key-here"
+# Or create a .env file with: Groq_API_KEY=your-api-key-here
 
 # Start the backend
 python backend.py
